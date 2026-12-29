@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sobarkhoborwb24.github.io/sobarkhobor-stories/web-stories/sitemap.xml
